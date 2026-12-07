@@ -1,7 +1,7 @@
 name: Add event
 description: Template for adding an event.
 title: "[Request]: - EVENT NAME"
-labels: ["foundational-request"]
+labels: ["Event"]
 body:
   - type: markdown
     attributes:
